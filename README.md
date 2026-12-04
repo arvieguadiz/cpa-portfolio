@@ -1,75 +1,132 @@
-# React + TypeScript + Vite
+# Jeza Bilangbilin — CPA Portfolio
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A personal professional portfolio website for **Jeza Bilangbilin**, a Certified Public Accountant (CPA).
 
-Currently, two official plugins are available:
+The website is designed to introduce her professional background, present her services, and provide visitors with an easy way to get in touch.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Overview
 
-## React Compiler
+This project features a clean, modern, and responsive design with an elegant navy blue, champagne gold, and ivory color palette.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+### Features
 
-## Expanding the ESLint configuration
+- Responsive navigation bar
+- Hero section introducing Jeza
+- About section highlighting her professional background
+- Services section
+- Contact section with an email link
+- Responsive footer
+- Smooth animations and transitions
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+## Built With
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+- **React 19** — UI library
+- **TypeScript** — Type-safe JavaScript
+- **Vite** — Development and build tool
+- **Motion for React** — Animations
+- **CSS3** — Styling and responsive layouts
+- **Google Fonts** — DM Sans and Playfair Display
 
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
+## Getting Started
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+Follow these instructions to run the project on your local machine.
 
+### Prerequisites
+
+Make sure you have the following installed:
+
+- [Node.js](https://nodejs.org/)
+- [Git](https://git-scm.com/)
+- [Visual Studio Code](https://code.visualstudio.com/)
+
+### Installation
+
+1. Clone the repository:
+
+   ```bash
+   git clone https://github.com/arvieguadiz/cpa-portfolio.git
+   ```
+
+2. Navigate to the project folder:
+
+   ```bash
+   cd cpa-portfolio
+   ```
+
+3. Install the dependencies:
+
+   ```bash
+   npm install
+   ```
+
+4. Start the development server:
+
+   ```bash
+   npm run dev
+   ```
+
+5. Open the local URL displayed in your terminal, usually:
+
+   `http://localhost:5173`
+
+## Available Scripts
+
+| Command           | Description                           |
+| ----------------- | ------------------------------------- |
+| `npm run dev`     | Starts the development server         |
+| `npm run build`   | Builds the project for production     |
+| `npm run lint`    | Checks the code for linting issues    |
+| `npm run preview` | Previews the production build locally |
+
+## Project Structure
+
+```text
+cpa-portfolio/
+├── public/
+├── src/
+│   ├── assets/
+│   ├── components/
+│   │   ├── Navbar.tsx
+│   │   └── Footer.tsx
+│   ├── sections/
+│   │   ├── Hero.tsx
+│   │   ├── About.tsx
+│   │   ├── Services.tsx
+│   │   └── Contact.tsx
+│   ├── styles/
+│   │   ├── Navbar.css
+│   │   ├── Hero.css
+│   │   ├── About.css
+│   │   ├── Services.css
+│   │   ├── Contact.css
+│   │   └── Footer.css
+│   ├── App.tsx
+│   ├── App.css
+│   ├── index.css
+│   └── main.tsx
+├── index.html
+├── package.json
+└── README.md
 ```
 
-You can also install [eslint-plugin-react-x](https://npmx.dev/package/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://npmx.dev/package/eslint-plugin-react-dom) for React-specific lint rules:
+## Project Status
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
+The initial website structure and main sections have been implemented.
 
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+Planned updates include:
 
-```
+- Adding Jeza's professional portrait.
+- Confirming and finalizing the services offered.
+- Further content and design refinements.
+- Deployment to Cloudflare Pages.
+
+## Contact
+
+**Jeza Bilangbilin**  
+Certified Public Accountant (CPA)
+
+Email: [bilangbilinjeza@gmail.com](mailto:bilangbilinjeza@gmail.com)
+
+---
+
+Developed with care using React, TypeScript, and Vite.
