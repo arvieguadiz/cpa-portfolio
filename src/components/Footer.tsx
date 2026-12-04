@@ -1,0 +1,47 @@
+import "../styles/Footer.css";
+
+function Footer() {
+  const currentYear = new Date().getFullYear();
+
+  return (
+    <footer className="footer">
+      <div className="container footer-container">
+        <div className="footer-brand">
+          <a href="#home" className="footer-logo">
+            <span className="footer-monogram">JB</span>
+            <span className="footer-brand-text">
+              JEZA BILANGBILIN
+              <small>CERTIFIED PUBLIC ACCOUNTANT</small>
+            </span>
+          </a>
+
+          <p>Bringing clarity and confidence to financial information.</p>
+        </div>
+
+        <div className="footer-links">
+          <h3>QUICK LINKS</h3>
+          <a href="#home">Home</a>
+          <a href="#about">About</a>
+          <a href="#services">Services</a>
+          <a href="#contact">Contact</a>
+        </div>
+
+        <div className="footer-contact">
+          <h3>GET IN TOUCH</h3>
+          <a href="mailto:bilangbilinjeza@gmail.com">
+            bilangbilinjeza@gmail.com
+          </a>
+        </div>
+      </div>
+
+      <div className="footer-bottom">
+        <div className="container footer-bottom-content">
+          <p>© {currentYear} Jeza Bilangbilin. All rights reserved.</p>
+          <a href="#home">BACK TO TOP ↑</a>
+        </div>
+      </div>
+    </footer>
+  );
+}
+
+export default Footer;

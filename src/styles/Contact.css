@@ -1,0 +1,55 @@
+/* CONTACT SECTION */
+
+.contact-section {
+  background: var(--navy);
+  color: white;
+  padding: 110px 0;
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+}
+
+.contact-content {
+  position: relative;
+  z-index: 1;
+}
+
+.contact-content .eyebrow {
+  justify-content: center;
+}
+
+.contact-content h2 {
+  font-size: clamp(42px, 5vw, 60px);
+  color: white;
+  margin-bottom: 25px;
+}
+
+.contact-content h2 span {
+  color: var(--gold);
+}
+
+.contact-content > p {
+  max-width: 510px;
+  margin: 0 auto 35px;
+  color: #c9d0d9;
+  font-size: 13px;
+  line-height: 1.9;
+}
+
+.contact-button {
+  background: var(--gold);
+  color: var(--navy);
+}
+
+.contact-button:hover {
+  background: white;
+  transform: translateY(-3px);
+}
+
+/* CONTACT RESPONSIVE STYLES */
+
+@media (max-width: 700px) {
+  .contact-section {
+    padding: 85px 0;
+  }
+}

@@ -1,0 +1,139 @@
+/* GOOGLE FONTS */
+@import url("https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap");
+
+/* GLOBAL VARIABLES */
+
+:root {
+  font-family: "DM Sans", sans-serif;
+  color: #253247;
+  background: #ffffff;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  scroll-behavior: smooth;
+
+  --navy: #14243a;
+  --navy-light: #203650;
+  --gold: #c7a66b;
+  --gold-light: #dfc99d;
+  --cream: #f7f5ef;
+  --white: #ffffff;
+  --text: #626977;
+}
+
+/* GLOBAL RESET */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  min-width: 320px;
+  line-height: 1.7;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+button {
+  font: inherit;
+}
+
+h1,
+h2,
+h3 {
+  font-family: "Playfair Display", serif;
+  font-weight: 500;
+  line-height: 1.2;
+}
+
+/* SHARED LAYOUT */
+
+.container {
+  width: min(1160px, 90%);
+  margin: 0 auto;
+}
+
+.section {
+  padding: 110px 0;
+}
+
+/* NAVIGATION OFFSET FIX */
+
+#home,
+#about,
+#services,
+#contact {
+  scroll-margin-top: 100px;
+}
+
+/* SHARED TEXT STYLES */
+
+.eyebrow {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  color: var(--gold);
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 3px;
+  margin-bottom: 25px;
+}
+
+/* SHARED BUTTON STYLES */
+
+.button {
+  display: inline-flex;
+  align-items: center;
+  gap: 20px;
+  padding: 16px 25px;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  transition: all 0.3s ease;
+}
+
+/* MOBILE NAVIGATION */
+
+@media (max-width: 700px) {
+  .navbar {
+    height: 76px;
+  }
+
+  .menu-toggle {
+    display: block;
+  }
+
+  .nav-links {
+    display: none;
+    position: absolute;
+    top: 76px;
+    left: 0;
+    width: 100%;
+    background: white;
+    padding: 28px 5%;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 25px;
+    box-shadow: 0 12px 20px rgba(0, 0, 0, 0.05);
+  }
+
+  .nav-links.open {
+    display: flex;
+  }
+
+  .section {
+    padding: 80px 0;
+  }
+}
+
+/* SMALL MOBILE SCREENS */
+
+@media (max-width: 380px) {
+  .brand-text {
+    font-size: 10px;
+  }
+}

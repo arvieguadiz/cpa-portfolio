@@ -1,0 +1,55 @@
+/* ABOUT SECTION */
+
+.about-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 100px;
+  align-items: start;
+}
+
+.about-heading h2 {
+  color: var(--navy);
+  font-size: clamp(36px, 4vw, 49px);
+}
+
+.about-heading h2 span {
+  color: var(--gold);
+}
+
+.about-description p {
+  color: var(--text);
+  font-size: 14px;
+  line-height: 2;
+  margin-bottom: 20px;
+}
+
+.about-description strong {
+  color: var(--navy);
+}
+
+.text-link {
+  display: inline-block;
+  margin-top: 15px;
+  color: var(--gold);
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.text-link span {
+  margin-left: 8px;
+}
+
+/* ABOUT RESPONSIVE STYLES */
+
+@media (max-width: 950px) {
+  .about-grid {
+    gap: 55px;
+  }
+}
+
+@media (max-width: 700px) {
+  .about-grid {
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+}
