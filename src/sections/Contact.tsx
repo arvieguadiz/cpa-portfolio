@@ -14,15 +14,16 @@ function Contact() {
         <span className="eyebrow">LET'S CONNECT</span>
 
         <h2>
-          Have a question?
+          Let's start
           <br />
-          <span>Let's talk.</span>
+          <span>a conversation.</span>
         </h2>
 
         <p>
-          Whether you'd like to learn more about my professional background or
-          discuss a potential opportunity, I'd be happy to hear from you. Feel
-          free to reach out and let's start a conversation.
+          I'm always open to connecting with fellow professionals, exploring
+          meaningful opportunities, and building valuable professional
+          relationships. If you'd like to get in touch, I'd be happy to hear
+          from you.
         </p>
 
         <a

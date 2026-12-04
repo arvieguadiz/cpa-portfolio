@@ -2,9 +2,14 @@
 
 .about-grid {
   display: grid;
-  grid-template-columns: 1fr 1fr;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
   gap: 100px;
   align-items: start;
+}
+
+.about-heading,
+.about-description {
+  min-width: 0;
 }
 
 .about-heading h2 {
@@ -16,6 +21,8 @@
   color: var(--gold);
 }
 
+/* ABOUT DESCRIPTION */
+
 .about-description p {
   color: var(--text);
   font-size: 14px;
@@ -26,6 +33,51 @@
 .about-description strong {
   color: var(--navy);
 }
+
+/* EDUCATION AND CREDENTIALS */
+
+.about-credentials {
+  margin-top: 35px;
+  margin-bottom: 25px;
+}
+
+.about-credentials > h3 {
+  color: var(--navy);
+  font-size: 17px;
+  margin-bottom: 22px;
+}
+
+.credential-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 15px;
+  margin-bottom: 20px;
+}
+
+.credential-marker {
+  flex-shrink: 0;
+  width: 9px;
+  height: 9px;
+  margin-top: 6px;
+  background: var(--gold);
+  border-radius: 50%;
+}
+
+.credential-item h4 {
+  color: var(--navy);
+  font-size: 13px;
+  font-weight: 700;
+  margin-bottom: 5px;
+}
+
+.credential-item p {
+  color: var(--text);
+  font-size: 12px;
+  line-height: 1.7;
+  margin-bottom: 0;
+}
+
+/* CONTACT LINK */
 
 .text-link {
   display: inline-block;
@@ -39,7 +91,7 @@
   margin-left: 8px;
 }
 
-/* ABOUT RESPONSIVE STYLES */
+/* RESPONSIVE STYLES */
 
 @media (max-width: 950px) {
   .about-grid {
@@ -49,7 +101,7 @@
 
 @media (max-width: 700px) {
   .about-grid {
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0, 1fr);
     gap: 30px;
   }
 }

@@ -2,7 +2,7 @@
 
 A personal professional portfolio website for **Jeza Bilangbilin**, a Certified Public Accountant (CPA).
 
-The website is designed to introduce her professional background, present her services, and provide visitors with an easy way to get in touch.
+The website presents her professional background, education, credentials, practice area, and current professional experience. It also provides visitors with a convenient way to get in touch.
 
 ## Overview
 
@@ -13,10 +13,11 @@ This project features a clean, modern, and responsive design with an elegant nav
 - Responsive navigation bar
 - Hero section introducing Jeza
 - About section highlighting her professional background
-- Services section
-- Contact section with an email link
+- Areas of Practice & Experience section
+- Contact section with a direct email link
 - Responsive footer
 - Smooth animations and transitions
+- Professional portrait integration
 
 ## Built With
 
@@ -71,54 +72,57 @@ Make sure you have the following installed:
 
 ## Available Scripts
 
-| Command           | Description                           |
-| ----------------- | ------------------------------------- |
-| `npm run dev`     | Starts the development server         |
-| `npm run build`   | Builds the project for production     |
-| `npm run lint`    | Checks the code for linting issues    |
-| `npm run preview` | Previews the production build locally |
+| Command           | Description                                               |
+| ----------------- | --------------------------------------------------------- |
+| `npm run dev`     | Starts the development server                             |
+| `npm run build`   | Checks TypeScript and builds the project for production   |
+| `npm run lint`    | Checks the code for linting issues                        |
+| `npm run preview` | Previews the production build locally                     |
+| `npm run test`    | Runs linting, TypeScript checks, and the production build |
 
 ## Project Structure
 
 ```text
 cpa-portfolio/
 ├── public/
+│   └── favicon.svg
 ├── src/
 │   ├── assets/
+│   │   └── jeza-profile.JPG
 │   ├── components/
 │   │   ├── Navbar.tsx
 │   │   └── Footer.tsx
 │   ├── sections/
 │   │   ├── Hero.tsx
 │   │   ├── About.tsx
-│   │   ├── Services.tsx
+│   │   ├── Experience.tsx
 │   │   └── Contact.tsx
 │   ├── styles/
 │   │   ├── Navbar.css
 │   │   ├── Hero.css
 │   │   ├── About.css
-│   │   ├── Services.css
+│   │   ├── Experience.css
 │   │   ├── Contact.css
 │   │   └── Footer.css
 │   ├── App.tsx
-│   ├── App.css
 │   ├── index.css
 │   └── main.tsx
 ├── index.html
 ├── package.json
+├── package-lock.json
+├── vite.config.ts
+├── eslint.config.js
+├── tsconfig.json
+├── tsconfig.app.json
+├── tsconfig.node.json
 └── README.md
 ```
 
 ## Project Status
 
-The initial website structure and main sections have been implemented.
+The portfolio's main sections, responsive layouts, animations, and professional portrait have been implemented.
 
-Planned updates include:
-
-- Adding Jeza's professional portrait.
-- Confirming and finalizing the services offered.
-- Further content and design refinements.
-- Deployment to Cloudflare Pages.
+The website is currently undergoing code review and refinement before its next GitHub update and deployment.
 
 ## Contact
 

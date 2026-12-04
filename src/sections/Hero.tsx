@@ -1,4 +1,5 @@
 import { motion } from "motion/react";
+import jezaPhoto from "../assets/jeza-profile.jpg";
 import "../styles/Hero.css";
 
 function Hero() {
@@ -19,15 +20,17 @@ function Hero() {
           </span>
 
           <h1>
-            Making finances
+            Driven by
             <br />
-            <span>easier to understand.</span>
+            <span>purpose and precision.</span>
           </h1>
 
           <p className="hero-description">
-            Hi, I'm Jeza Bilangbilin, a Certified Public Accountant. With more
-            than two years of professional experience, I'm committed to bringing
-            clarity, care, and confidence to every financial engagement.
+            Hi, I'm Jeza Bilangbilin, a Certified Public Accountant with
+            experience in Advisory Services and accounting operations. I value
+            accuracy, integrity, and thoughtful financial work, bringing
+            dedication and attention to detail to every professional
+            responsibility.
           </p>
 
           <div className="hero-actions">
@@ -42,7 +45,7 @@ function Hero() {
 
           <div className="hero-note">
             <span className="note-line" />
-            YOUR ACCOUNTING PROFESSIONAL
+            CERTIFIED PUBLIC ACCOUNTANT
           </div>
         </motion.div>
 
@@ -55,13 +58,11 @@ function Hero() {
           <div className="portrait-decoration" />
 
           <div className="portrait-card">
-            <div className="portrait-placeholder">
-              <span className="portrait-monogram">JB</span>
-              <span className="portrait-caption">PROFESSIONAL PORTRAIT</span>
-              <span className="portrait-instruction">
-                Jeza's photo will go here
-              </span>
-            </div>
+            <img
+              src={jezaPhoto}
+              alt="Jeza Bilangbilin, Certified Public Accountant"
+              className="portrait-image"
+            />
           </div>
 
           <div className="portrait-label">

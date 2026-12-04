@@ -1,6 +1,21 @@
 import { motion } from "motion/react";
 import "../styles/About.css";
 
+const credentials = [
+  {
+    title: "Certified Public Accountant",
+    detail: "Licensed in 2023",
+  },
+  {
+    title: "Bachelor of Science in Accountancy",
+    detail: "St. Anthony's College · 2018",
+  },
+  {
+    title: "Civil Service Professional",
+    detail: "Professional Eligibility",
+  },
+];
+
 function About() {
   return (
     <section className="section about-section" id="about">
@@ -13,10 +28,11 @@ function About() {
           transition={{ duration: 0.7 }}
         >
           <span className="eyebrow">GET TO KNOW ME</span>
+
           <h2>
-            Making numbers
+            A foundation built
             <br />
-            <span>make sense.</span>
+            <span>on knowledge.</span>
           </h2>
         </motion.div>
 
@@ -28,18 +44,42 @@ function About() {
           transition={{ duration: 0.7, delay: 0.15 }}
         >
           <p>
-            With more than two years of professional experience in accounting, I
-            believe that accounting is more than just working with numbers. It's
-            about bringing clarity to financial information, supporting better
-            decisions, and helping people understand their finances with
-            confidence.
+            I am Jeza Bilangbilin, a Certified Public Accountant with more than
+            two years of professional experience. My background in accounting
+            and my practice area in Advisory Services have helped me develop a
+            strong appreciation for accuracy, accountability, and thoughtful
+            financial analysis.
           </p>
 
           <p>
-            My goal is to approach every professional engagement with care,
-            attention to detail, and a commitment to delivering reliable
-            results.
+            Through my professional experience, including my current assignment
+            involving Technical Assistance disbursements for an international
+            development finance institution, I continue to strengthen my
+            understanding of financial processes and professional
+            responsibilities.
           </p>
+
+          <div className="about-credentials">
+            <h3>Education &amp; Credentials</h3>
+
+            {credentials.map((credential, index) => (
+              <motion.div
+                className="credential-item"
+                key={credential.title}
+                initial={{ opacity: 0, y: 15 }}
+                whileInView={{ opacity: 1, y: 0 }}
+                viewport={{ once: true }}
+                transition={{ duration: 0.5, delay: 0.2 + index * 0.1 }}
+              >
+                <span className="credential-marker" />
+
+                <div>
+                  <h4>{credential.title}</h4>
+                  <p>{credential.detail}</p>
+                </div>
+              </motion.div>
+            ))}
+          </div>
 
           <a href="#contact" className="text-link">
             Let's connect <span>↗</span>

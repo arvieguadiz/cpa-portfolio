@@ -1,8 +1,10 @@
-/* SERVICES SECTION */
+/* EXPERIENCE SECTION */
 
-.services-section {
+.experience-section {
   background: var(--cream);
 }
+
+/* SECTION HEADING */
 
 .section-heading {
   text-align: center;
@@ -24,87 +26,96 @@
   margin-top: 15px;
 }
 
-.service-grid {
+/* EXPERIENCE CARDS */
+
+.experience-grid {
   display: grid;
-  grid-template-columns: repeat(4, 1fr);
-  gap: 18px;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 22px;
+  max-width: 900px;
+  margin: 0 auto;
 }
 
-.service-card {
+.experience-card {
   position: relative;
-  background: white;
-  padding: 32px 25px;
-  min-height: 285px;
+  min-width: 0;
+  min-height: 310px;
   display: flex;
   flex-direction: column;
+  padding: 35px 30px;
+  background: white;
   border-bottom: 2px solid transparent;
-  transition: all 0.35s ease;
+  transition:
+    transform 0.35s ease,
+    border-color 0.35s ease,
+    box-shadow 0.35s ease;
 }
 
-.service-card:hover {
+.experience-card:hover {
   transform: translateY(-7px);
   border-bottom-color: var(--gold);
   box-shadow: 0 15px 35px rgba(20, 36, 58, 0.07);
 }
 
-.service-number {
+.experience-number {
   color: var(--gold);
   font-size: 11px;
   font-weight: 700;
   letter-spacing: 2px;
 }
 
-.service-arrow {
+.experience-arrow {
   position: absolute;
-  right: 25px;
+  right: 30px;
   top: 27px;
   color: var(--gold);
   font-size: 18px;
 }
 
-.service-card h3 {
-  color: var(--navy);
-  font-size: 21px;
-  margin: 40px 0 15px;
+.experience-category {
+  color: var(--gold);
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1.8px;
+  margin-top: 35px;
 }
 
-.service-card p {
+.experience-card h3 {
+  color: var(--navy);
+  font-size: 21px;
+  line-height: 1.4;
+  margin: 12px 0 8px;
+}
+
+.experience-card h4 {
+  color: var(--navy);
+  font-size: 13px;
+  font-weight: 600;
+  margin-bottom: 15px;
+}
+
+.experience-card p {
   color: var(--text);
   font-size: 12px;
   line-height: 1.9;
 }
 
-.service-bottom-line {
+.experience-bottom-line {
   margin-top: auto;
   padding-top: 20px;
   width: 35px;
   border-bottom: 1px solid var(--gold);
 }
 
-/* SERVICES RESPONSIVE STYLES */
-
-@media (max-width: 950px) {
-  .service-grid {
-    grid-template-columns: repeat(2, 1fr);
-  }
-}
+/* RESPONSIVE STYLES */
 
 @media (max-width: 700px) {
-  .service-grid {
-    grid-template-columns: 1fr;
+  .experience-grid {
+    grid-template-columns: minmax(0, 1fr);
+    max-width: 480px;
   }
 
-  .service-card {
-    min-height: 240px;
+  .experience-card {
+    min-height: 280px;
   }
-}
-
-/* SERVICES NOTE */
-
-.services-note {
-  margin-top: 30px;
-  text-align: center;
-  color: var(--text);
-  font-size: 11px;
-  font-style: italic;
 }

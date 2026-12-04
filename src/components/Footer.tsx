@@ -15,14 +15,17 @@ function Footer() {
             </span>
           </a>
 
-          <p>Bringing clarity and confidence to financial information.</p>
+          <p>
+            Committed to professional excellence, accuracy, and clarity in
+            financial work.
+          </p>
         </div>
 
         <div className="footer-links">
           <h3>QUICK LINKS</h3>
           <a href="#home">Home</a>
           <a href="#about">About</a>
-          <a href="#services">Services</a>
+          <a href="#experience">Experience</a>
           <a href="#contact">Contact</a>
         </div>
 

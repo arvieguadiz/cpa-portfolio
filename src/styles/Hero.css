@@ -28,6 +28,8 @@
   z-index: 2;
 }
 
+/* HERO CONTENT */
+
 .gold-line {
   width: 30px;
   height: 1px;
@@ -99,7 +101,7 @@
   background: var(--gold);
 }
 
-/* PORTRAIT */
+/* PROFESSIONAL PORTRAIT */
 
 .hero-visual {
   position: relative;
@@ -114,36 +116,15 @@
   padding: 12px;
   background: white;
   box-shadow: 0 25px 60px rgba(20, 36, 58, 0.12);
+  overflow: hidden;
 }
 
-.portrait-placeholder {
-  aspect-ratio: 4 / 5;
-  background:
-    radial-gradient(circle at 70% 20%, #eee5d4 0, transparent 40%),
-    linear-gradient(145deg, #e7dfd0, #d4c6ad);
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
-  align-items: center;
-  color: var(--navy);
-}
-
-.portrait-monogram {
-  font-family: "Playfair Display", serif;
-  font-size: 100px;
-  color: rgba(20, 36, 58, 0.7);
-}
-
-.portrait-caption {
-  font-size: 10px;
-  font-weight: 700;
-  letter-spacing: 2px;
-}
-
-.portrait-instruction {
-  font-size: 10px;
-  margin-top: 8px;
-  color: #77736c;
+.portrait-image {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center top;
 }
 
 .portrait-decoration {
@@ -179,6 +160,8 @@
   margin-top: 4px;
 }
 
+/* HERO FOOTER */
+
 .hero-footer {
   position: absolute;
   bottom: 25px;
@@ -192,7 +175,7 @@
   letter-spacing: 2px;
 }
 
-/* HERO RESPONSIVE STYLES */
+/* RESPONSIVE STYLES */
 
 @media (max-width: 950px) {
   .hero-grid {
@@ -202,7 +185,7 @@
 
 @media (max-width: 700px) {
   .hero {
-    padding: 120px 0 105px;
+    padding: 150px 0 105px;
   }
 
   .hero-grid {
