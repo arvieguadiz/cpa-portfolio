@@ -1,3 +1,4 @@
+import { ArrowUpRight } from "lucide-react";
 import { motion } from "motion/react";
 import "../styles/Navbar.css";
 
@@ -24,7 +25,7 @@ function Navbar() {
           <a href="#about">About</a>
           <a href="#experience">Experience</a>
           <a href="#contact" className="nav-contact">
-            Let's Talk <span>↗</span>
+            Let's Talk <ArrowUpRight size={16} strokeWidth={1.8} />
           </a>
         </nav>
       </div>

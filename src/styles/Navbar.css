@@ -94,6 +94,15 @@
   color: var(--navy);
 }
 
+.nav-contact svg {
+  flex-shrink: 0;
+  transition: transform 0.3s ease;
+}
+
+.nav-contact:hover svg {
+  transform: translate(2px, -2px);
+}
+
 /* MOBILE NAVIGATION */
 
 @media (max-width: 700px) {

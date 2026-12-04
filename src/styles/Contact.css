@@ -41,9 +41,21 @@
   color: var(--navy);
 }
 
+.contact-button svg {
+  width: 17px;
+  height: 17px;
+  margin-left: 5px;
+  vertical-align: middle;
+  transition: transform 0.3s ease;
+}
+
 .contact-button:hover {
   background: white;
   transform: translateY(-3px);
+}
+
+.contact-button:hover svg {
+  transform: translate(2px, -2px);
 }
 
 /* CONTACT RESPONSIVE STYLES */

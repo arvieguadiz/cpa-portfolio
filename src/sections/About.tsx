@@ -1,3 +1,4 @@
+import { ArrowUpRight } from "lucide-react";
 import { motion } from "motion/react";
 import "../styles/About.css";
 
@@ -82,7 +83,7 @@ function About() {
           </div>
 
           <a href="#contact" className="text-link">
-            Let's connect <span>↗</span>
+            Let's connect <ArrowUpRight size={16} strokeWidth={1.8} />
           </a>
         </motion.div>
       </div>

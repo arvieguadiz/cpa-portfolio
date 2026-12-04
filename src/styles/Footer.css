@@ -124,6 +124,21 @@
   color: var(--white);
 }
 
+.footer-bottom .back-to-top {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+}
+
+.back-to-top svg {
+  flex-shrink: 0;
+  transition: transform 0.3s ease;
+}
+
+.back-to-top:hover svg {
+  transform: translateY(-3px);
+}
+
 /* TABLET RESPONSIVE */
 
 @media (max-width: 850px) {

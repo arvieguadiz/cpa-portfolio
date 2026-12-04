@@ -1,3 +1,4 @@
+import { ArrowUp } from "lucide-react";
 import "../styles/Footer.css";
 
 function Footer() {
@@ -40,7 +41,9 @@ function Footer() {
       <div className="footer-bottom">
         <div className="container footer-bottom-content">
           <p>© {currentYear} Jeza Bilangbilin. All rights reserved.</p>
-          <a href="#home">BACK TO TOP ↑</a>
+          <a href="#home" className="back-to-top">
+            BACK TO TOP <ArrowUp size={14} strokeWidth={1.8} />
+          </a>
         </div>
       </div>
     </footer>

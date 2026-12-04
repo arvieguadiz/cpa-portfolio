@@ -69,7 +69,11 @@
   right: 30px;
   top: 27px;
   color: var(--gold);
-  font-size: 18px;
+  transition: transform 0.3s ease;
+}
+
+.experience-card:hover .experience-arrow {
+  transform: translate(2px, -2px);
 }
 
 .experience-category {

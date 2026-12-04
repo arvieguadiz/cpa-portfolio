@@ -1,3 +1,4 @@
+import { ArrowRight, ArrowUpRight } from "lucide-react";
 import { motion } from "motion/react";
 import jezaPhoto from "../assets/jeza-profile.jpg";
 import "../styles/Hero.css";
@@ -35,11 +36,11 @@ function Hero() {
 
           <div className="hero-actions">
             <a href="#contact" className="button button-primary">
-              Get in Touch <span>↗</span>
+              Get in Touch <ArrowUpRight size={17} strokeWidth={1.8} />
             </a>
 
             <a href="#about" className="text-button">
-              Discover My Story <span>→</span>
+              Discover My Story <ArrowRight size={17} strokeWidth={1.8} />
             </a>
           </div>
 

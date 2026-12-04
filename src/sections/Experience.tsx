@@ -1,3 +1,4 @@
+import { ArrowUpRight } from "lucide-react";
 import { motion } from "motion/react";
 import "../styles/Experience.css";
 
@@ -52,7 +53,12 @@ function Experience() {
             >
               <span className="experience-number">{experience.number}</span>
 
-              <div className="experience-arrow">↗</div>
+              <ArrowUpRight
+                className="experience-arrow"
+                size={19}
+                strokeWidth={1.8}
+                aria-hidden="true"
+              />
 
               <span className="experience-category">{experience.category}</span>
 

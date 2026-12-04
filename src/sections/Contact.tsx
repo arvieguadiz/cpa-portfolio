@@ -1,3 +1,4 @@
+import { ArrowUpRight } from "lucide-react";
 import { motion } from "motion/react";
 import "../styles/Contact.css";
 
@@ -30,7 +31,7 @@ function Contact() {
           href="mailto:bilangbilinjeza@gmail.com"
           className="button contact-button"
         >
-          Send Me an Email <span>↗</span>
+          Send Me an Email <ArrowUpRight size={17} strokeWidth={1.8} />
         </a>
       </motion.div>
     </section>
