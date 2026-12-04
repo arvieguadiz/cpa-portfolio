@@ -13,7 +13,6 @@ function About() {
           transition={{ duration: 0.7 }}
         >
           <span className="eyebrow">GET TO KNOW ME</span>
-
           <h2>
             Making numbers
             <br />
@@ -29,15 +28,10 @@ function About() {
           transition={{ duration: 0.7, delay: 0.15 }}
         >
           <p>
-            Hello! I'm <strong>Jeza Bilangbilin</strong>, a Certified Public
-            Accountant (CPA) with more than two years of professional
-            experience.
-          </p>
-
-          <p>
-            I believe that accounting is more than just working with numbers.
-            It's about bringing clarity to financial information, supporting
-            better decisions, and helping people understand their finances with
+            With more than two years of professional experience in accounting, I
+            believe that accounting is more than just working with numbers. It's
+            about bringing clarity to financial information, supporting better
+            decisions, and helping people understand their finances with
             confidence.
           </p>
 
