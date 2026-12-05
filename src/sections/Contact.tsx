@@ -1,8 +1,26 @@
-import { ArrowUpRight } from "lucide-react";
+import { useState } from "react";
+import { ArrowUpRight, Copy, Check } from "lucide-react";
 import { motion } from "motion/react";
 import "../styles/Contact.css";
 
 function Contact() {
+  const [copied, setCopied] = useState(false);
+
+  const email = "bilangbilinjeza@gmail.com";
+
+  const handleCopyEmail = async () => {
+    try {
+      await navigator.clipboard.writeText(email);
+      setCopied(true);
+
+      window.setTimeout(() => {
+        setCopied(false);
+      }, 2000);
+    } catch {
+      setCopied(false);
+    }
+  };
+
   return (
     <section className="contact-section" id="contact">
       <motion.div
@@ -27,12 +45,30 @@ function Contact() {
           from you.
         </p>
 
-        <a
-          href="mailto:bilangbilinjeza@gmail.com"
-          className="button contact-button"
-        >
-          Send Me an Email <ArrowUpRight size={17} strokeWidth={1.8} />
-        </a>
+        <div className="contact-actions">
+          <a href={`mailto:${email}`} className="button contact-button">
+            Send Me an Email <ArrowUpRight size={17} strokeWidth={1.8} />
+          </a>
+
+          <button
+            type="button"
+            className="contact-email-copy"
+            onClick={handleCopyEmail}
+            aria-label="Copy email address"
+          >
+            <span>{email}</span>
+
+            {copied ? (
+              <Check size={16} strokeWidth={2} />
+            ) : (
+              <Copy size={16} strokeWidth={1.8} />
+            )}
+          </button>
+
+          <span className="contact-copy-feedback" aria-live="polite">
+            {copied ? "Email copied!" : ""}
+          </span>
+        </div>
       </motion.div>
     </section>
   );

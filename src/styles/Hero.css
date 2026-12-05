@@ -26,6 +26,7 @@
   gap: 70px;
   position: relative;
   z-index: 2;
+  min-width: 0;
 }
 
 /* HERO CONTENT */
@@ -40,7 +41,9 @@
   color: var(--navy);
   font-size: clamp(42px, 5.2vw, 66px);
   letter-spacing: -1.8px;
+  line-height: 1.12;
   margin-bottom: 26px;
+  overflow-wrap: break-word;
 }
 
 .hero h1 span {
@@ -50,8 +53,8 @@
 .hero-description {
   color: var(--text);
   max-width: 490px;
-  font-size: 15px;
-  line-height: 1.9;
+  font-size: 17px;
+  line-height: 1.85;
   margin-bottom: 34px;
 }
 
@@ -75,7 +78,7 @@
 
 .text-button {
   color: var(--navy);
-  font-size: 12px;
+  font-size: 14px;
   font-weight: 700;
 }
 
@@ -111,8 +114,8 @@
   align-items: center;
   gap: 12px;
   margin-top: 65px;
-  font-size: 9px;
-  letter-spacing: 2px;
+  font-size: 11px;
+  letter-spacing: 1.8px;
   color: #888b90;
   font-weight: 600;
 }
@@ -121,6 +124,7 @@
   width: 36px;
   height: 1px;
   background: var(--gold);
+  flex-shrink: 0;
 }
 
 /* PROFESSIONAL PORTRAIT */
@@ -130,6 +134,7 @@
   max-width: 405px;
   width: 100%;
   margin: auto;
+  min-width: 0;
 }
 
 .portrait-card {
@@ -154,6 +159,7 @@
   z-index: 1;
   border: 1px solid var(--gold);
   inset: 35px -25px -25px 35px;
+  pointer-events: none;
 }
 
 .portrait-label {
@@ -170,15 +176,15 @@
 .portrait-label span {
   display: block;
   font-family: "Playfair Display", serif;
-  font-size: 16px;
+  font-size: 17px;
   letter-spacing: 1px;
 }
 
 .portrait-label small {
   display: block;
   color: var(--gold-light);
-  font-size: 8px;
-  letter-spacing: 2px;
+  font-size: 10px;
+  letter-spacing: 1.5px;
   margin-top: 4px;
 }
 
@@ -191,23 +197,35 @@
   right: 5%;
   display: flex;
   justify-content: space-between;
+  align-items: center;
+  gap: 12px;
   color: #93918a;
-  font-size: 9px;
+  font-size: 10px;
   font-weight: 600;
-  letter-spacing: 2px;
+  letter-spacing: 1.5px;
 }
 
-/* RESPONSIVE STYLES */
+/* TABLETS AND SMALL LAPTOPS */
 
 @media (max-width: 950px) {
   .hero-grid {
     gap: 40px;
   }
+
+  .hero h1 {
+    font-size: clamp(40px, 5.5vw, 54px);
+  }
+
+  .hero-visual {
+    max-width: 360px;
+  }
 }
 
-@media (max-width: 700px) {
+/* TABLETS */
+
+@media (max-width: 820px) {
   .hero {
-    padding: 150px 0 105px;
+    padding: 145px 0 110px;
   }
 
   .hero-grid {
@@ -215,31 +233,150 @@
     gap: 55px;
   }
 
+  .hero-content {
+    max-width: 620px;
+  }
+
   .hero h1 {
-    font-size: 44px;
+    font-size: clamp(44px, 7vw, 58px);
+  }
+
+  .hero-description {
+    max-width: 560px;
+  }
+
+  .hero-visual {
+    max-width: 350px;
+  }
+
+  .hero-note {
+    margin-top: 40px;
+  }
+}
+
+/* MOBILE */
+
+@media (max-width: 700px) {
+  .hero {
+    min-height: auto;
+    padding: 145px 0 110px;
+  }
+
+  .hero-grid {
+    gap: 48px;
+  }
+
+  .hero h1 {
+    font-size: clamp(38px, 9vw, 48px);
+    letter-spacing: -1.2px;
+    line-height: 1.15;
+    margin-bottom: 20px;
+  }
+
+  .hero-description {
+    font-size: 16px;
+    line-height: 1.8;
+    margin-bottom: 28px;
+  }
+
+  .hero-actions {
+    gap: 18px;
+  }
+
+  .text-button {
+    font-size: 13px;
+  }
+
+  .hero-note {
+    margin-top: 35px;
+    font-size: 10px;
+    letter-spacing: 1.3px;
   }
 
   .hero-visual {
     max-width: 330px;
   }
 
-  .hero-note {
-    margin-top: 40px;
+  .portrait-decoration {
+    inset: 25px -15px -15px 25px;
+  }
+
+  .portrait-label {
+    padding: 15px 12px;
+  }
+
+  .portrait-label small {
+    font-size: 9px;
   }
 
   .hero-footer {
-    font-size: 8px;
+    left: 5%;
+    right: 5%;
+    bottom: 20px;
+    font-size: 9px;
     letter-spacing: 1px;
+    flex-wrap: wrap;
   }
 }
 
+/* SMALL MOBILE SCREENS */
+
 @media (max-width: 380px) {
+  .hero {
+    padding-top: 140px;
+    padding-bottom: 105px;
+  }
+
+  .hero-grid {
+    gap: 40px;
+  }
+
   .hero h1 {
-    font-size: 37px;
+    font-size: 36px;
+    letter-spacing: -1px;
+  }
+
+  .hero-description {
+    font-size: 15px;
   }
 
   .hero-actions {
     align-items: flex-start;
     flex-direction: column;
+    gap: 18px;
+  }
+
+  .hero-visual {
+    max-width: 290px;
+  }
+
+  .hero-note {
+    gap: 8px;
+    font-size: 9px;
+    letter-spacing: 1px;
+  }
+
+  .hero-footer {
+    font-size: 8px;
+  }
+}
+
+/* EXTRA SMALL SCREENS */
+
+@media (max-width: 320px) {
+  .hero h1 {
+    font-size: 32px;
+  }
+
+  .hero-description {
+    font-size: 15px;
+  }
+
+  .hero-visual {
+    max-width: 260px;
+  }
+
+  .portrait-label span {
+    font-size: 15px;
   }
 }

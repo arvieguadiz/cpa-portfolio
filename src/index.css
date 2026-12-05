@@ -2,6 +2,7 @@
 
 :root {
   font-family: "DM Sans", sans-serif;
+  font-size: 16px;
   color: #253247;
   background: #ffffff;
   font-synthesis: none;
@@ -15,6 +16,9 @@
   --cream: #f7f5ef;
   --white: #ffffff;
   --text: #626977;
+
+  /* NAVBAR HEIGHT */
+  --navbar-height: 88px;
 }
 
 /* GLOBAL RESET */
@@ -27,7 +31,8 @@
 
 body {
   min-width: 320px;
-  line-height: 1.7;
+  font-size: 16px;
+  line-height: 1.75;
 }
 
 a {
@@ -56,6 +61,7 @@ h3 {
 
 .section {
   padding: 110px 0;
+  scroll-margin-top: var(--navbar-height);
 }
 
 /* NAVIGATION OFFSET */
@@ -64,7 +70,7 @@ h3 {
 #about,
 #experience,
 #contact {
-  scroll-margin-top: 100px;
+  scroll-margin-top: var(--navbar-height);
 }
 
 /* SHARED TEXT STYLES */
@@ -74,9 +80,9 @@ h3 {
   align-items: center;
   gap: 12px;
   color: var(--gold);
-  font-size: 10px;
+  font-size: 12px;
   font-weight: 700;
-  letter-spacing: 3px;
+  letter-spacing: 2.5px;
   margin-bottom: 25px;
 }
 
@@ -85,18 +91,81 @@ h3 {
 .button {
   display: inline-flex;
   align-items: center;
+  justify-content: center;
   gap: 20px;
   padding: 16px 25px;
-  font-size: 11px;
+  font-size: 13px;
   font-weight: 700;
   letter-spacing: 1px;
-  transition: all 0.3s ease;
+  cursor: pointer;
+  transition:
+    transform 0.3s cubic-bezier(0.2, 0.8, 0.2, 1),
+    background-color 0.3s ease,
+    color 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+.button:active {
+  transform: translateY(-1px) scale(0.98);
+}
+
+.button:focus-visible {
+  outline: 2px solid var(--gold);
+  outline-offset: 4px;
+}
+
+/* GLOBAL INTERACTION POLISH */
+
+a,
+button {
+  -webkit-tap-highlight-color: transparent;
+}
+
+button {
+  cursor: pointer;
+}
+
+::selection {
+  background: var(--gold-light);
+  color: var(--navy);
 }
 
 /* RESPONSIVE GLOBAL STYLES */
 
 @media (max-width: 700px) {
+  :root {
+    --navbar-height: 105px;
+  }
+
   .section {
     padding: 80px 0;
+  }
+
+  body {
+    font-size: 15px;
+    line-height: 1.7;
+  }
+
+  .eyebrow {
+    font-size: 11px;
+    letter-spacing: 2px;
+    margin-bottom: 20px;
+  }
+
+  .button {
+    font-size: 12px;
+  }
+}
+
+/* REDUCED MOTION ACCESSIBILITY */
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
   }
 }

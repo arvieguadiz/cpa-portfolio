@@ -1,8 +1,51 @@
+import { useEffect, useState } from "react";
 import { ArrowUpRight } from "lucide-react";
 import { motion } from "motion/react";
 import "../styles/Navbar.css";
 
 function Navbar() {
+  const [activeSection, setActiveSection] = useState("home");
+
+  useEffect(() => {
+    const sections = ["home", "about", "experience", "contact"];
+
+    const handleScroll = () => {
+      const threshold = window.innerHeight * 0.35;
+
+      // Highlight Contact when the visitor reaches the bottom.
+      const isAtBottom =
+        window.innerHeight + window.scrollY >=
+        document.documentElement.scrollHeight - 2;
+
+      if (isAtBottom) {
+        setActiveSection("contact");
+        return;
+      }
+
+      let currentSection = "home";
+
+      sections.forEach((sectionId) => {
+        const section = document.getElementById(sectionId);
+
+        if (section && section.getBoundingClientRect().top <= threshold) {
+          currentSection = sectionId;
+        }
+      });
+
+      setActiveSection(currentSection);
+    };
+
+    handleScroll();
+
+    window.addEventListener("scroll", handleScroll, { passive: true });
+    window.addEventListener("resize", handleScroll);
+
+    return () => {
+      window.removeEventListener("scroll", handleScroll);
+      window.removeEventListener("resize", handleScroll);
+    };
+  }, []);
+
   return (
     <motion.header
       className="navbar"
@@ -21,10 +64,39 @@ function Navbar() {
         </a>
 
         <nav className="nav-links">
-          <a href="#home">Home</a>
-          <a href="#about">About</a>
-          <a href="#experience">Experience</a>
-          <a href="#contact" className="nav-contact">
+          <a
+            href="#home"
+            className={activeSection === "home" ? "active" : ""}
+            aria-current={activeSection === "home" ? "location" : undefined}
+          >
+            Home
+          </a>
+
+          <a
+            href="#about"
+            className={activeSection === "about" ? "active" : ""}
+            aria-current={activeSection === "about" ? "location" : undefined}
+          >
+            About
+          </a>
+
+          <a
+            href="#experience"
+            className={activeSection === "experience" ? "active" : ""}
+            aria-current={
+              activeSection === "experience" ? "location" : undefined
+            }
+          >
+            Experience
+          </a>
+
+          <a
+            href="#contact"
+            className={`nav-contact ${
+              activeSection === "contact" ? "active" : ""
+            }`}
+            aria-current={activeSection === "contact" ? "location" : undefined}
+          >
             Let's Talk <ArrowUpRight size={16} strokeWidth={1.8} />
           </a>
         </nav>

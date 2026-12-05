@@ -9,7 +9,11 @@
   z-index: 1000;
   background: rgba(255, 255, 255, 0.96);
   backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
   border-bottom: 1px solid rgba(20, 36, 58, 0.07);
+  transition:
+    background-color 0.3s ease,
+    border-color 0.3s ease;
 }
 
 .navbar-container {
@@ -25,6 +29,12 @@
   display: flex;
   align-items: center;
   gap: 13px;
+  flex-shrink: 0;
+  transition: opacity 0.3s ease;
+}
+
+.navbar-brand:hover {
+  opacity: 0.8;
 }
 
 .brand-monogram {
@@ -33,18 +43,29 @@
   display: flex;
   align-items: center;
   justify-content: center;
+  flex-shrink: 0;
   border: 1px solid var(--gold);
   color: var(--gold);
   font-family: "Playfair Display", serif;
   font-size: 17px;
   font-weight: 600;
+  transition:
+    background-color 0.3s ease,
+    color 0.3s ease,
+    transform 0.35s ease;
+}
+
+.navbar-brand:hover .brand-monogram {
+  background: var(--gold);
+  color: var(--white);
+  transform: rotate(-5deg);
 }
 
 .brand-text {
   display: flex;
   flex-direction: column;
   color: var(--navy);
-  font-size: 12px;
+  font-size: 13px;
   font-weight: 700;
   letter-spacing: 1.5px;
   line-height: 1.5;
@@ -52,7 +73,7 @@
 
 .brand-text small {
   color: var(--text);
-  font-size: 8px;
+  font-size: 10px;
   font-weight: 500;
   letter-spacing: 1.2px;
 }
@@ -62,15 +83,41 @@
 .nav-links {
   display: flex;
   align-items: center;
-  gap: 38px;
+  gap: 34px;
 }
 
 .nav-links a {
+  position: relative;
   color: var(--navy);
-  font-size: 11px;
+  font-size: 13px;
   font-weight: 600;
   white-space: nowrap;
-  transition: color 0.3s ease;
+  transition:
+    color 0.3s ease,
+    transform 0.3s ease;
+}
+
+.nav-links > a:not(.nav-contact):hover {
+  transform: translateY(-2px);
+}
+
+/* GOLD ACTIVE INDICATOR */
+
+.nav-links > a:not(.nav-contact)::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -9px;
+  width: 100%;
+  height: 2px;
+  background: var(--gold);
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 0.35s cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+
+.nav-links > a:not(.nav-contact).active::after {
+  transform: scaleX(1);
 }
 
 .nav-links a:hover {
@@ -80,18 +127,32 @@
 .nav-links .nav-contact {
   display: flex;
   align-items: center;
-  gap: 12px;
-  padding: 12px 20px;
+  gap: 10px;
+  padding: 12px 18px;
   background: var(--navy);
   color: var(--white);
+  border: 1px solid transparent;
   transition:
     background 0.3s ease,
-    color 0.3s ease;
+    color 0.3s ease,
+    border-color 0.3s ease,
+    transform 0.3s ease,
+    box-shadow 0.3s ease;
 }
 
 .nav-links .nav-contact:hover {
   background: var(--gold);
   color: var(--navy);
+  transform: translateY(-2px);
+  box-shadow: 0 5px 14px rgba(20, 36, 58, 0.12);
+}
+
+.nav-links .nav-contact:active {
+  transform: translateY(0) scale(0.98);
+}
+
+.nav-links .nav-contact.active {
+  border-color: var(--gold);
 }
 
 .nav-contact svg {
@@ -101,6 +162,40 @@
 
 .nav-contact:hover svg {
   transform: translate(2px, -2px);
+}
+
+/* KEYBOARD ACCESSIBILITY */
+
+.nav-links a:focus-visible,
+.navbar-brand:focus-visible {
+  outline: 2px solid var(--gold);
+  outline-offset: 5px;
+}
+
+/* TABLETS AND SMALL LAPTOPS */
+
+@media (min-width: 701px) and (max-width: 1000px) {
+  .nav-links {
+    gap: 20px;
+  }
+
+  .nav-links a {
+    font-size: 12px;
+  }
+
+  .nav-links .nav-contact {
+    padding: 10px 14px;
+    gap: 8px;
+  }
+
+  .brand-text {
+    font-size: 12px;
+    letter-spacing: 1px;
+  }
+
+  .brand-text small {
+    font-size: 9px;
+  }
 }
 
 /* MOBILE NAVIGATION */
@@ -124,6 +219,7 @@
 
   .navbar-brand {
     justify-content: flex-start;
+    min-width: 0;
   }
 
   .nav-links {
@@ -133,7 +229,7 @@
     flex-direction: row;
     justify-content: flex-start;
     align-items: center;
-    gap: 28px;
+    gap: 25px;
     padding: 0 0 5px;
     overflow-x: auto;
     overflow-y: hidden;
@@ -143,6 +239,8 @@
     box-shadow: none;
     border: none;
     -webkit-overflow-scrolling: touch;
+    overscroll-behavior-x: contain;
+    touch-action: pan-x;
   }
 
   .nav-links::-webkit-scrollbar {
@@ -150,12 +248,24 @@
   }
 
   .nav-links a {
-    font-size: 11px;
+    font-size: 12px;
     flex-shrink: 0;
+    min-height: 34px;
+    display: inline-flex;
+    align-items: center;
+  }
+
+  .nav-links > a:not(.nav-contact):hover {
+    transform: none;
+  }
+
+  .nav-links > a:not(.nav-contact)::after {
+    bottom: 0;
   }
 
   .nav-links .nav-contact {
     width: auto;
+    min-height: 34px;
     padding: 7px 12px;
     gap: 6px;
   }
@@ -164,24 +274,86 @@
 /* SMALL MOBILE SCREENS */
 
 @media (max-width: 380px) {
+  .navbar-container {
+    gap: 10px;
+  }
+
   .brand-text {
-    font-size: 10px;
+    font-size: 11px;
+    letter-spacing: 1px;
   }
 
   .brand-text small {
-    font-size: 7px;
+    font-size: 9px;
+    letter-spacing: 1px;
   }
 
   .brand-monogram {
     width: 38px;
     height: 38px;
+    font-size: 15px;
   }
 
   .nav-links {
-    gap: 23px;
+    gap: 20px;
   }
 
   .nav-links a {
-    font-size: 10px;
+    font-size: 11px;
+  }
+}
+
+/* EXTRA SMALL SCREENS */
+
+@media (max-width: 320px) {
+  .nav-links {
+    gap: 16px;
+  }
+
+  .nav-links a {
+    font-size: 11px;
+  }
+}
+
+/* TOUCH DEVICES */
+
+@media (hover: none) {
+  .navbar-brand:hover {
+    opacity: 1;
+  }
+
+  .navbar-brand:hover .brand-monogram {
+    background: transparent;
+    color: var(--gold);
+    transform: none;
+  }
+
+  .nav-links > a:not(.nav-contact):hover {
+    transform: none;
+  }
+
+  .nav-links .nav-contact:hover {
+    transform: none;
+    box-shadow: none;
+  }
+}
+
+/* REDUCED MOTION ACCESSIBILITY */
+
+@media (prefers-reduced-motion: reduce) {
+  .navbar,
+  .navbar-brand,
+  .brand-monogram,
+  .nav-links a,
+  .nav-links a::after,
+  .nav-links .nav-contact,
+  .nav-contact svg {
+    transition: none;
+  }
+
+  .navbar-brand:hover .brand-monogram,
+  .nav-links > a:not(.nav-contact):hover,
+  .nav-links .nav-contact:hover {
+    transform: none;
   }
 }
