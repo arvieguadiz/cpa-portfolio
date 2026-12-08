@@ -5,19 +5,19 @@ import "../styles/Experience.css";
 const experiences = [
   {
     number: "01",
-    category: "MY PRACTICE AREA",
-    title: "Advisory Services",
+    category: "CURRENT POSITION",
+    title: "Senior Associate – Advisory Services",
     organization: "Reyes Tacandong & Co.",
     description:
-      "My practice area at Reyes Tacandong & Co. is Advisory Services, where I continue to develop my professional knowledge and experience.",
+      "I work as a Senior Associate under the Advisory Services practice area at Reyes Tacandong & Co., contributing to financial and accounting-related engagements while continuing to develop my professional expertise.",
   },
   {
     number: "02",
-    category: "MY CURRENT ASSIGNMENT",
-    title: "Accounting Services – Disbursement",
+    category: "CURRENT ASSIGNMENT",
+    title: "Technical Assistance (TA) Disbursements",
     organization: "International Development Finance Institution",
     description:
-      "I handle the processing, monitoring, and management of Technical Assistance (TA) disbursements for an international development finance institution.",
+      "In my current assignment, I handle the processing, review, and monitoring of Technical Assistance (TA) disbursements, ensuring that payment requests and supporting financial documents are complete, accurate, and properly documented.",
   },
 ];
 
@@ -34,11 +34,9 @@ function Experience() {
         >
           <span className="eyebrow">PROFESSIONAL BACKGROUND</span>
 
-          <h2>Areas of Practice &amp; Experience</h2>
+          <h2>Professional Experience</h2>
 
-          <p>
-            A look into my professional practice area and current assignment.
-          </p>
+          <p>An overview of my current professional role and assignment.</p>
         </motion.div>
 
         <div className="experience-grid">

@@ -17,8 +17,8 @@ function Footer() {
           </a>
 
           <p>
-            Committed to professional excellence, accuracy, and clarity in
-            financial work.
+            Providing reliable accounting and financial support through
+            accuracy, organization, and professional care.
           </p>
         </div>
 
@@ -27,6 +27,7 @@ function Footer() {
           <a href="#home">Home</a>
           <a href="#about">About</a>
           <a href="#experience">Experience</a>
+          <a href="#services">Services</a>
           <a href="#contact">Contact</a>
         </div>
 

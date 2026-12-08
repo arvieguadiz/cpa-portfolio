@@ -27,11 +27,12 @@ function Hero() {
           </h1>
 
           <p className="hero-description">
-            Hi, I'm Jeza Bilangbilin, a Certified Public Accountant with
-            experience in Advisory Services and accounting operations. I value
-            accuracy, integrity, and thoughtful financial work, bringing
-            dedication and attention to detail to every professional
-            responsibility.
+            Hi, I'm Jeza Bilangbilin, a Certified Public Accountant and Senior
+            Associate under the Advisory Services practice area at Reyes
+            Tacandong &amp; Co. My professional experience includes accounting
+            operations, payment processing, financial documentation, and
+            financial monitoring. I bring accuracy, integrity, and attention to
+            detail to every engagement.
           </p>
 
           <div className="hero-actions">
@@ -46,7 +47,7 @@ function Hero() {
 
           <div className="hero-note">
             <span className="note-line" />
-            CERTIFIED PUBLIC ACCOUNTANT
+            SENIOR ASSOCIATE · ADVISORY SERVICES
           </div>
         </motion.div>
 
@@ -61,14 +62,14 @@ function Hero() {
           <div className="portrait-card">
             <img
               src={jezaPhoto}
-              alt="Jeza Bilangbilin, Certified Public Accountant"
+              alt="Jeza Bilangbilin, Certified Public Accountant and Senior Associate"
               className="portrait-image"
             />
           </div>
 
           <div className="portrait-label">
             <span>JEZA BILANGBILIN</span>
-            <small>CERTIFIED PUBLIC ACCOUNTANT</small>
+            <small>CPA · SENIOR ASSOCIATE</small>
           </div>
         </motion.div>
       </div>

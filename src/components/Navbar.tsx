@@ -7,7 +7,7 @@ function Navbar() {
   const [activeSection, setActiveSection] = useState("home");
 
   useEffect(() => {
-    const sections = ["home", "about", "experience", "contact"];
+    const sections = ["home", "about", "experience", "services", "contact"];
 
     const handleScroll = () => {
       const threshold = window.innerHeight * 0.35;
@@ -88,6 +88,14 @@ function Navbar() {
             }
           >
             Experience
+          </a>
+
+          <a
+            href="#services"
+            className={activeSection === "services" ? "active" : ""}
+            aria-current={activeSection === "services" ? "location" : undefined}
+          >
+            Services
           </a>
 
           <a

@@ -45,19 +45,27 @@ function About() {
           transition={{ duration: 0.7, delay: 0.15 }}
         >
           <p>
-            I am Jeza Bilangbilin, a Certified Public Accountant with more than
-            two years of professional experience. My background in accounting
-            and my practice area in Advisory Services have helped me develop a
-            strong appreciation for accuracy, accountability, and thoughtful
-            financial analysis.
+            I am Jeza Bilangbilin, a Certified Public Accountant and Senior
+            Associate under the Advisory Services practice area at Reyes
+            Tacandong &amp; Co. My professional background has given me
+            experience in accounting operations, financial documentation,
+            payment processing, and financial monitoring.
           </p>
 
           <p>
-            Through my professional experience, including my current assignment
-            involving Technical Assistance disbursements for an international
-            development finance institution, I continue to strengthen my
-            understanding of financial processes and professional
-            responsibilities.
+            In my current assignment with an international development finance
+            institution, I handle Technical Assistance (TA) disbursements,
+            contributing to the review and processing of payment requests and
+            supporting financial documents. These responsibilities have
+            strengthened my attention to detail and commitment to accuracy,
+            accountability, and established financial procedures.
+          </p>
+
+          <p>
+            I also offer accounting and financial support in areas such as
+            bookkeeping, accounts payable management, bank reconciliation, and
+            financial reporting, helping clients maintain organized and reliable
+            financial records.
           </p>
 
           <div className="about-credentials">

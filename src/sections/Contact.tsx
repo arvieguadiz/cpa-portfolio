@@ -39,10 +39,10 @@ function Contact() {
         </h2>
 
         <p>
-          I'm always open to connecting with fellow professionals, exploring
-          meaningful opportunities, and building valuable professional
-          relationships. If you'd like to get in touch, I'd be happy to hear
-          from you.
+          Whether you need accounting and financial support or would simply like
+          to discuss a professional opportunity, I'm happy to connect. Feel free
+          to reach out so we can explore how my experience and services may
+          support your needs.
         </p>
 
         <div className="contact-actions">
