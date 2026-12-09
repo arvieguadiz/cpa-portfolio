@@ -5,6 +5,7 @@ import "../styles/Navbar.css";
 
 function Navbar() {
   const [activeSection, setActiveSection] = useState("home");
+  const [scrollProgress, setScrollProgress] = useState(0);
 
   useEffect(() => {
     const sections = ["home", "about", "experience", "services", "contact"];
@@ -12,7 +13,14 @@ function Navbar() {
     const handleScroll = () => {
       const threshold = window.innerHeight * 0.35;
 
-      // Highlight Contact when the visitor reaches the bottom.
+      const scrollableHeight =
+        document.documentElement.scrollHeight - window.innerHeight;
+
+      const progress =
+        scrollableHeight > 0 ? (window.scrollY / scrollableHeight) * 100 : 0;
+
+      setScrollProgress(Math.min(100, Math.max(0, progress)));
+
       const isAtBottom =
         window.innerHeight + window.scrollY >=
         document.documentElement.scrollHeight - 2;
@@ -53,15 +61,29 @@ function Navbar() {
       animate={{ opacity: 1, y: 0 }}
       transition={{ duration: 0.6 }}
     >
-      <div className="container navbar-container">
-        <a href="#home" className="navbar-brand">
-          <span className="brand-monogram">JB</span>
+      {/* READING PROGRESS INDICATOR */}
+      <div className="scroll-progress-track" aria-hidden="true">
+        <div
+          className="scroll-progress-bar"
+          style={{ width: `${scrollProgress}%` }}
+        />
+      </div>
 
-          <span className="brand-text">
-            JEZA BILANGBILIN
-            <small>CERTIFIED PUBLIC ACCOUNTANT</small>
-          </span>
-        </a>
+      <div className="container navbar-container">
+        <div className="navbar-brand-group">
+          <a href="#home" className="navbar-brand">
+            <span className="brand-monogram">JB</span>
+
+            <span className="brand-text">
+              JEZA BILANGBILIN
+              <small>CERTIFIED PUBLIC ACCOUNTANT</small>
+            </span>
+          </a>
+
+          <a href="#contact" className="nav-contact-mobile">
+            Let's Talk <ArrowUpRight size={15} strokeWidth={1.8} />
+          </a>
+        </div>
 
         <nav className="nav-links">
           <a

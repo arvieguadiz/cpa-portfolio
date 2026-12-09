@@ -29,8 +29,13 @@
   box-sizing: border-box;
 }
 
+html,
 body {
   min-width: 320px;
+  overflow-x: clip;
+}
+
+body {
   font-size: 16px;
   line-height: 1.75;
 }
@@ -42,6 +47,7 @@ a {
 
 button {
   font: inherit;
+  cursor: pointer;
 }
 
 h1,
@@ -69,6 +75,7 @@ h3 {
 #home,
 #about,
 #experience,
+#services,
 #contact {
   scroll-margin-top: var(--navbar-height);
 }
@@ -109,7 +116,9 @@ h3 {
   transform: translateY(-1px) scale(0.98);
 }
 
-.button:focus-visible {
+.button:focus-visible,
+a:focus-visible,
+button:focus-visible {
   outline: 2px solid var(--gold);
   outline-offset: 4px;
 }
@@ -119,10 +128,6 @@ h3 {
 a,
 button {
   -webkit-tap-highlight-color: transparent;
-}
-
-button {
-  cursor: pointer;
 }
 
 ::selection {
