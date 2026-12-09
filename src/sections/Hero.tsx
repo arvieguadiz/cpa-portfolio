@@ -1,6 +1,6 @@
 import { ArrowRight, ArrowUpRight } from "lucide-react";
 import { motion } from "motion/react";
-import jezaPhoto from "../assets/jeza-profile.jpg";
+import jezaPhoto from "../assets/jeza-profile.webp";
 import "../styles/Hero.css";
 
 function Hero() {
